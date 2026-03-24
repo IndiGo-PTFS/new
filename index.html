@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IndiGo PTFS — On-Time, Everytime.</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="icon" href="image3.png" type="image/x-icon" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <i data-lucide="plane" class="icon-sky"></i>
+      <span class="font-display">IndiGo PTFS</span>
+    </div>
+    <div class="nav-links">
+      <a href="#fleet">Fleet</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="staff.html">Staff Portal</a>
+    </div>
+    <div class="nav-status">
+      <span class="live-dot-wrapper">
+        <span class="live-dot-ping"></span>
+        <span class="live-dot"></span>
+      </span>
+      <span class="live-label">Live Ops</span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <video id="hero-video" autoplay muted loop playsinline class="hero-video">
+  <source src="takeoff.mp4" type="video/mp4">
+</video>
+      <div class="hero-overlay-radial"></div>
+      <div class="hero-overlay-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <h1 class="font-display">
+        IndiGo PTFS: On-Time,&nbsp;<br><span class="text-sky">Everytime.</span>
+      </h1>
+      <p class="hero-sub">
+        Experience regional excellence and long-haul precision in the skies of Roblox PTFS.
+      </p>
+      <div class="hero-btns">
+        <button class="btn-primary btn-shine">Join the Crew</button>
+        <button class="btn-outline" onclick="document.getElementById('fleet').scrollIntoView({behavior:'smooth'})">Explore Fleet</button>
+      </div>
+    </div>
+    <div class="hero-bottom-fade"></div>
+  </section>
+
+  <!-- FIDS BOARD -->
+  <section id="schedule" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-label">Services around the Globe</p>
+        <h2 class="font-display">Our Services</h2>
+      </div>
+
+  
+
+      <!-- Flight Cards Grid -->
+      <div class="flights-grid" id="flights-grid"></div>
+    </div>
+  </section>
+
+<section id="fleet" class="section">
+  <div class="container">
+    <div class="section-header scroll-reveal">
+      <p class="section-label">Our Equipment</p>
+      <h2 class="font-display">The 6E Fleet</h2>
+    </div>
+    <div class="fleet-grid" id="fleet-grid"></div> 
+  </div>
+</section>
+  <!-- Fleet Modal -->
+  <div id="fleet-modal" class="modal-overlay hidden" onclick="closeFleetModal(event)">
+    <div class="modal-box glass-strong" onclick="event.stopPropagation()">
+      <div class="modal-img-wrap">
+        <img id="modal-img" src="" alt="" />
+        <div class="modal-img-fade"></div>
+        <button class="modal-close" onclick="closeFleetModal()">
+          <i data-lucide="x"></i>
+        </button>
+        <div class="modal-title-block">
+          <h3 class="font-display" id="modal-name"></h3>
+          <p id="modal-reg-type"></p>
+        </div>
+      </div>
+      <div class="modal-specs" id="modal-specs"></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-label">Cabin &amp; Services</p>
+        <h2 class="font-display">Travel Your Way</h2>
+        <p class="section-sub">From budget-friendly economy to premium business class — choose the experience that fits your journey.</p>
+      </div>
+      <div class="services-grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- ANNOUNCEMENTS -->
+  <section id="announcements" class="section">
+    <div class="container narrow">
+      <div class="section-header scroll-reveal">
+        <p class="section-label">Intelligence Terminal</p>
+        <h2 class="font-display">Announcements</h2>
+      </div>
+      <div class="announcements-list" id="announcements-list"></div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-label">Executive Deck</p>
+        <h2 class="font-display">Leadership</h2>
+      </div>
+      <div class="leadership-grid" id="leadership-grid"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <i data-lucide="plane" class="icon-sky"></i>
+        <span class="font-display">IndiGo PTFS</span>
+      </div>
+      <p class="footer-copy">© 2026 IndiGo PTFS Virtual Airline. Not affiliated with InterGlobe Aviation.</p>
+    </div>
+  </footer>
+<div id="fleet-modal" class="modal-overlay hidden" onclick="closeFleetModal(event)">
+  <div class="modal-content glass">
+    <button class="modal-close" onclick="closeFleetModal()">×</button>
+    <div class="modal-grid">
+      <div class="modal-left">
+        <img id="modal-img" src="" alt="Plane">
+      </div>
+      <div class="modal-right">
+        <div class="modal-header">
+          <h2 id="modal-name" class="font-display"></h2>
+          <p id="modal-reg-type" class="section-label"></p>
+        </div>
+        <div id="modal-specs" class="specs-list">
+          </div>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="app.js"></script>
+</body>
+</html>
